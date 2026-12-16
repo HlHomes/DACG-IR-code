@@ -1,11 +1,16 @@
-# Degradation-Aware Adaptive Context Gating for Unified Image Restoration (DACG-IR)
+# 🎉 Degradation-Aware Adaptive Context Gating for Unified Image Restoration (DACG-IR)
 
 **Authors:** Lei He, Jielei Chu*, Fengmao Lv, Weide Liu, Tianrui Li, Jun Cheng, Yuming Fang  
 **\* Corresponding Author**
 
-[![paper](https://img.shields.io/badge/arXiv-Paper-<COLOR>.svg)](https://arxiv.org/abs/2605.01236)
+🎉 **本论文已被 IEEE Transactions on Image Processing (TIP) 录用！**
 
-<details>
+[![arXiv](https://img.shields.io/badge/arXiv-2605.01236-b31b1b.svg)](https://arxiv.org/abs/2605.01236)
+[![IEEE TIP](https://img.shields.io/badge/IEEE%20TIP-11844444-00629B.svg)](https://ieeexplore.ieee.org/document/11844444)
+
+📄 **Paper:** [arXiv](https://arxiv.org/abs/2605.01236) | [IEEE TIP](https://ieeexplore.ieee.org/document/11844444)
+
+<details open>
   <summary>
   <font size="+1">Abstract</font>
   </summary>
@@ -82,49 +87,25 @@ Test: [Rain+fog](https://github.com/liruoteng/HeavyRainRemoval), [Snow100K-L]( h
 
 # 🔍 Results
 
-<br>
+### Three-task All-in-One Restoration.
+<p align="center">
+  <img src="fig/result_task_3.png" alt="Three-task All-in-One Restoration">
+</p>
 
-<details>
-  <summary>
-  <font>Three-task All-in-One Restoration.</font>
-  </summary>
-  <p align="center">
-  <img src = "fig/result_task_3.png">
-  </p>
-</details>
+### Five-task All-in-One Restoration.
+<p align="center">
+  <img src="fig/result_task_5.png" alt="Five-task All-in-One Restoration">
+</p>
 
-<br>
+### Mul-Weather Restoration.
+<p align="center">
+  <img src="fig/result_mul_weather.png" alt="Mul-Weather Restoration">
+</p>
 
-<details>
-  <summary>
-  <font> Five-task All-in-One Restoration.</font>
-  </summary>
-  <p align="center">
-  <img src = "fig/result_task_5.png">
-  </p>
-</details>
-
-<br>
-
-<details>
-  <summary>
-  <font> Mul-Weather Restoration.</font>
-  </summary>
-  <p align="center">
-  <img src = "fig/result_mul_weather.png">
-  </p>
-</details>
-
-  <br>
-
-<details>
-  <summary>
-  <font> Composite Restoration.</font>
-  </summary>
-  <p align="center">
-  <img src = "fig/result_composite.png">
-  </p>
-</details>
+### Composite Restoration.
+<p align="center">
+  <img src="fig/result_composite.png" alt="Composite Restoration">
+</p>
 
 # 🧪Testing
 
@@ -202,15 +183,16 @@ This code is built upon:
 
 # 📖 Citation
 
-```
-@misc{he2026degradationawareadaptivecontextgating,
-      title={Degradation-Aware Adaptive Context Gating for Unified Image Restoration}, 
-      author={Lei He and Jielei Chu and Fengmao Lv and Weide Liu and Tianrui Li and Jun Cheng and Yuming Fang},
-      year={2026},
-      eprint={2605.01236},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2605.01236}, 
+```bibtex
+@article{he2026dacgir,
+  title={Degradation-Aware Adaptive Context Gating for Unified Image Restoration},
+  author={He, Lei and Chu, Jielei and Lv, Fengmao and Liu, Weide and Li, Tianrui and Cheng, Jun and Fang, Yuming},
+  journal={IEEE Transactions on Image Processing},
+  year={2026},
+  volume={},
+  number={},
+  pages={1--1},
+  doi={10.1109/TIP.2026.3761544}
 }
-```
 
+```
